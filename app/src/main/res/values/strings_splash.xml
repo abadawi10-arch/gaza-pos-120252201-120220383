@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="splash_offline">يعمل أوفلاين 100%</string>
+    <string name="splash_title">دكانك</string>
+    <string name="splash_subtitle">نقطة بيع غزة ودفتر الديون الذكي</string>
+    <string name="splash_english">Gaza POS &amp; Debt Manager</string>
+    <string name="splash_login">دخول برمز PIN</string>
+    <string name="splash_create">إنشاء رمز جديد (أول تشغيل)</string>
+</resources>

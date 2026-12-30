@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/drawerRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/splash_white"
+    android:layoutDirection="rtl"
+    android:orientation="vertical">
+
+    <!-- الرأس -->
+    <LinearLayout
+        android:id="@+id/drawerHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/splash_start"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+
+            <FrameLayout
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_drawer_logo">
+
+                <ImageView
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_splash_logo" />
+            </FrameLayout>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <ImageView
+                android:id="@+id/btnClose"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:contentDescription="@string/drawer_close"
+                android:src="@drawable/ic_drawer_close" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvDrawerStore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:fontFamily="@font/cairo_bold"
+            android:includeFontPadding="false"
+            android:textColor="@color/splash_white"
+            android:textSize="17sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/cairo_regular"
+            android:includeFontPadding="false"
+            android:text="@string/drawer_status"
+            android:textColor="@color/splash_mint_dark"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="12dp">
+
+            <TextView
+                style="@style/DrawerSection"
+                android:text="@string/drawer_section_main" />
+
+            <LinearLayout
+                android:id="@+id/drawerHome"
+                style="@style/DrawerItem">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_drawer_home"
+                    app:tint="@color/dash_text" />
+
+                <TextView
+                    style="@style/DrawerItemText"
+                    android:text="@string/nav_home" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/drawerCategories"
+                style="@style/DrawerItem">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_drawer_tag"
+                    app:tint="@color/dash_text" />
+
+                <TextView
+                    style="@style/DrawerItemText"
+                    android:text="@string/drawer_categories" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/drawerInvoices"
+                style="@style/DrawerItem">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_drawer_receipt"
+                    app:tint="@color/dash_text" />
+
+                <TextView
+                    style="@style/DrawerItemText"
+                    android:text="@string/drawer_invoices" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/drawerReports"
+                style="@style/DrawerItem">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_drawer_chart"
+                    app:tint="@color/dash_text" />
+
+                <TextView
+                    style="@style/DrawerItemText"
+                    android:text="@string/drawer_reports" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/drawerSettings"
+                style="@style/DrawerItem">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_drawer_gear"
+                    app:tint="@color/dash_text" />
+
+                <TextView
+                    style="@style/DrawerItemText"
+                    android:text="@string/drawer_settings" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginLeft="24dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginRight="24dp"
+                android:layout_marginBottom="8dp"
+                android:background="@color/dash_border" />
+
+            <TextView
+                style="@style/DrawerSection"
+                android:text="@string/drawer_section_security" />
+
+            <LinearLayout
+                android:id="@+id/drawerLock"
+                style="@style/DrawerItem">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_drawer_lock"
+                    app:tint="@color/dash_red" />
+
+                <TextView
+                    style="@style/DrawerItemText"
+                    android:text="@string/drawer_lock"
+                    android:textColor="@color/dash_red" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/dash_border" />
+
+    <LinearLayout
+        android:id="@+id/drawerFooter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/cairo_regular"
+            android:includeFontPadding="false"
+            android:text="@string/drawer_version"
+            android:textColor="@color/dash_muted"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_drawer_chip"
+            android:fontFamily="@font/cairo_bold"
+            android:includeFontPadding="false"
+            android:paddingLeft="12dp"
+            android:paddingTop="6dp"
+            android:paddingRight="12dp"
+            android:paddingBottom="6dp"
+            android:text="@string/drawer_chip"
+            android:textColor="@color/splash_primary"
+            android:textDirection="ltr"
+            android:textSize="11sp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/pinRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_pin"
+    android:gravity="center_horizontal"
+    android:layoutDirection="rtl"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:layout_marginTop="8dp"
+        android:paddingHorizontal="20dp">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentStart="true"
+            android:drawableStart="@drawable/ic_pin_back"
+            android:drawablePadding="6dp"
+            android:fontFamily="@font/cairo_bold"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="@string/pin_back"
+            android:textColor="@color/splash_white"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="110dp"
+            android:layout_height="match_parent"
+            android:layout_alignParentEnd="true"
+            android:background="@drawable/bg_splash_badge"
+            android:fontFamily="@font/cairo_bold"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="@string/pin_setup"
+            android:textColor="@color/splash_white"
+            android:textSize="11sp" />
+    </RelativeLayout>
+
+    <ImageView
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_marginTop="66dp"
+        android:background="@drawable/bg_splash_secondary"
+        android:padding="12dp"
+        android:src="@drawable/ic_pin_lock" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:fontFamily="@font/cairo_bold"
+        android:text="@string/pin_title"
+        android:textColor="@color/splash_white"
+        android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/cairo_bold"
+        android:text="@string/pin_hint"
+        android:textColor="@color/splash_mint_dark"
+        android:textSize="11sp" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:layoutDirection="ltr">
+
+        <View android:id="@+id/dot1" style="@style/PinDot" />
+        <View android:id="@+id/dot2" style="@style/PinDot" />
+        <View android:id="@+id/dot3" style="@style/PinDot" />
+        <View android:id="@+id/dot4" style="@style/PinDot" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="46dp"
+        android:layoutDirection="ltr"
+        android:orientation="vertical">
+
+        <LinearLayout style="@style/PinRow">
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/key1" style="@style/PinKey" android:text="1" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/key2" style="@style/PinKey" android:text="2" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/key3" style="@style/PinKey" android:text="3" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/PinRow">
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/key4" style="@style/PinKey" android:text="4" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/key5" style="@style/PinKey" android:text="5" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/key6" style="@style/PinKey" android:text="6" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/PinRow">
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/key7" style="@style/PinKey" android:text="7" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/key8" style="@style/PinKey" android:text="8" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/key9" style="@style/PinKey" android:text="9" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/PinRow">
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/keyNew"
+                style="@style/PinKey"
+                android:text="@string/pin_new"
+                android:textSize="13sp" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/key0" style="@style/PinKey" android:text="0" />
+            <ImageButton
+                android:id="@+id/keyDelete"
+                style="@style/PinKey"
+                android:src="@drawable/ic_pin_backspace" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

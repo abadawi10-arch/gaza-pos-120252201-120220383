@@ -7,28 +7,58 @@
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
         android:icon="@mipmap/ic_launcher"
-        android:label="@string/app_name"
+        android:label="Gaza POS"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.GazaPOS">
+
         <activity
-            android:name=".MainActivity"
-            android:exported="true"
-            android:windowSoftInputMode="adjustResize">
+            android:name=".SplashActivity"
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
         <activity
-            android:name=".LoginActivity"
+            android:name=".PinCreateActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PinEnterActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".dashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CustomersActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CustomerFormActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".CustomerDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ReportsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <!-- ترجع لما يضيف الشريك ملفها
         <activity
             android:name=".SignInActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        -->
     </application>
-
 </manifest>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cust_avatar_debt">#FEF3C7</color>
+    <color name="cust_paid">#059669</color>
+</resources>

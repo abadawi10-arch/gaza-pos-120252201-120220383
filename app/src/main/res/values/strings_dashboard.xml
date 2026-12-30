@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dash_title">الرئيسية</string>
+    <string name="dash_sales_today">مبيعات اليوم (%1$s)</string>
+    <string name="dash_invoices_count">%1$d فواتير</string>
+    <string name="dash_store">بقالة الأمل الحديثة</string>
+    <string name="dash_saved_local">محفوظ محلياً</string>
+    <string name="dash_total_debts">إجمالي الديون</string>
+    <string name="dash_low_stock">نواقص المخزون</string>
+    <string name="dash_products_count">%1$d منتجات</string>
+    <string name="dash_new_sale">بيع جديد</string>
+    <string name="dash_add_product">إضافة منتج</string>
+    <string name="dash_pay_debt">دفعة دين</string>
+    <string name="dash_last_invoices">آخر فواتير</string>
+    <string name="dash_type_debt">دين</string>
+    <string name="dash_type_cash">كاش</string>
+    <string name="dash_type_bank">بنكي</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_sale">بيع جديد</string>
+    <string name="nav_products">المنتجات</string>
+    <string name="nav_customers">الزبائن</string>
+    <string name="coming_soon">قريباً</string>
+</resources>
