@@ -2,4 +2,15 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="primary_teal">#006D65</color>
+    <color name="primary_teal_light">#D4F5EE</color>
+    <color name="bg_screen">#F7F9FA</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_dark">#1A2426</color>
+    <color name="text_muted">#7A8A8E</color>
+    <color name="stroke_light">#E2E8EA</color>
+    <color name="low_stock_red">#C62828</color>
+    <color name="low_stock_bg">#FFF5F6</color>
+    <color name="low_stock_badge_bg">#FFE4E6</color>
+    <color name="low_stock_stroke">#FECDD3</color>
 </resources>

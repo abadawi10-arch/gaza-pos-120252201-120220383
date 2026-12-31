@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">Gaza POS</string>
+    <string name="title_products">المنتجات</string>
+    <string name="hint_search_products">ابحث بالاسم أو الكود...</string>
+    <string name="filter_all">الكل (%1$d)</string>
+    <string name="filter_low_stock">نواقص (%1$d)</string>
+    <string name="filter_food">غذائية</string>
+    <string name="badge_low_stock">منخفض</string>
+    <string name="empty_products">لا توجد منتجات مضافة حالياً</string>
+    <string name="cd_open_drawer">فتح القائمة الجانبية</string>
+    <string name="cd_add_product">إضافة منتج جديد</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
 </resources>
