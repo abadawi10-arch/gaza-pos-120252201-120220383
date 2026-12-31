@@ -160,7 +160,7 @@ public class dashboardActivity extends AppCompatActivity {
         for (String[] invoice : INVOICES) {
 
             View item = getLayoutInflater().inflate(
-                    R.layout.item_invoice,
+                    R.layout.item_dash_invoice,
                     list,
                     false
             );

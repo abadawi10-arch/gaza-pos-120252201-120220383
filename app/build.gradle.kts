@@ -3,9 +3,8 @@ plugins {
 }
 
 android {
-    buildFeatures {
-        viewBinding = true
-    }
+
+    buildFeatures { viewBinding = true }
     namespace = "com.example.gazapos"
     compileSdk {
         version = release(37)
