@@ -1,9 +1,9 @@
 package com.example.gazapos;
 
+import android.content.Intent;
 import android.graphics.Color;
 import android.os.Bundle;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.activity.SystemBarStyle;
@@ -52,10 +52,10 @@ public class CustomersActivity extends AppCompatActivity {
         findViewById(R.id.tabAll).setOnClickListener(v -> { debtorsOnly = false; show(); });
         findViewById(R.id.tabDebtors).setOnClickListener(v -> { debtorsOnly = true; show(); });
 
-        for (int id : new int[]{R.id.btnMenu, R.id.btnAddCustomer}) {
-            findViewById(id).setOnClickListener(v ->
-                    Toast.makeText(this, R.string.coming_soon, Toast.LENGTH_SHORT).show());
-        }
+        // القائمة الجانبية + إضافة زبون
+        findViewById(R.id.btnMenu).setOnClickListener(v -> DrawerHelper.show(this));
+        findViewById(R.id.btnAddCustomer).setOnClickListener(v ->
+                startActivity(new Intent(this, CustomerFormActivity.class)));
 
         NavHelper.setup(this, R.id.navCustomers);
         show();

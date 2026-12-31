@@ -1,4 +1,3 @@
-
 package com.example.gazapos;
 
 import android.graphics.Color;
@@ -84,11 +83,16 @@ public class dashboardActivity extends AppCompatActivity {
 
         NavHelper.setup(this, R.id.navHome);
 
+        // زر القائمة الجانبية
+        View menu = findViewById(R.id.btnMenu);
+        if (menu != null) {
+            menu.setOnClickListener(v -> DrawerHelper.show(this));
+        }
+
         int[] soon = {
                 R.id.btnNewSale,
                 R.id.btnAddProduct,
                 R.id.btnPayDebt,
-                R.id.btnMenu,
                 R.id.btnBell
         };
 

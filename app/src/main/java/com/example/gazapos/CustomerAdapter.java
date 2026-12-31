@@ -1,12 +1,12 @@
 package com.example.gazapos;
 
+import android.content.Intent;
 import android.text.BidiFormatter;
 import android.text.TextDirectionHeuristics;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.core.content.ContextCompat;
@@ -74,8 +74,11 @@ public class CustomerAdapter extends RecyclerView.Adapter<CustomerAdapter.Holder
         h.amount.setTextColor(ContextCompat.getColor(ctx,
                 debt ? R.color.dash_amber : R.color.cust_paid));
 
-        h.itemView.setOnClickListener(v ->
-                Toast.makeText(ctx, R.string.coming_soon, Toast.LENGTH_SHORT).show());
+        // فتح شاشة حساب الزبون
+        final int customerId = c.id;
+        h.itemView.setOnClickListener(v -> ctx.startActivity(
+                new Intent(ctx, CustomerDetailsActivity.class)
+                        .putExtra(CustomerDetailsActivity.EXTRA_CUSTOMER_ID, customerId)));
     }
 
     @Override

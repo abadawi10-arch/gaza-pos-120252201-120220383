@@ -22,6 +22,9 @@ import java.util.concurrent.Executors;
 )
 public abstract class AppDatabase extends RoomDatabase {
 
+    // اسم ملف الداتابيس (نفس الاسم القديم بالظبط)
+    public static final String DB_NAME = "gaza_pos_db";
+
     private static volatile AppDatabase INSTANCE;
 
     private static final int NUMBER_OF_THREADS = 4;
@@ -43,11 +46,23 @@ public abstract class AppDatabase extends RoomDatabase {
                     INSTANCE = Room.databaseBuilder(
                             context.getApplicationContext(),
                             AppDatabase.class,
-                            "gaza_pos_db"
+                            DB_NAME
                     ).build();
                 }
             }
         }
         return INSTANCE;
+    }
+
+    // يسكّر الداتابيس (بنستخدمها قبل استعادة النسخة الاحتياطية)
+    public static void closeInstance() {
+        synchronized (AppDatabase.class) {
+            if (INSTANCE != null) {
+                if (INSTANCE.isOpen()) {
+                    INSTANCE.close();
+                }
+                INSTANCE = null;
+            }
+        }
     }
 }
