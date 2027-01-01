@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cancel">إلغاء</string>
+    <string name="method_cash">كاش</string>
+    <string name="method_bank">بنكي</string>
+    <string name="method_debt">دين</string>
+    <string name="method_wallet">محفظة</string>
+
+    <!-- نموذج الزبون -->
+    <string name="form_title">إضافة / تعديل زبون</string>
+    <string name="form_import">استيراد من جهات الاتصال (READ_CONTACTS)</string>
+    <string name="form_name">الاسم الكامل *</string>
+    <string name="form_phone">رقم الهاتف *</string>
+    <string name="form_notes">ملاحظات</string>
+    <string name="form_name_hint">مثال: فادي رجب المصري</string>
+    <string name="form_phone_hint">0595-334455</string>
+    <string name="form_notes_hint">قرب دوار السرايا — حساب شهري</string>
+    <string name="form_save">حفظ الزبون</string>
+    <string name="form_required">هذا الحقل مطلوب</string>
+    <string name="form_saved">تم حفظ الزبون</string>
+
+    <!-- حساب الزبون -->
+    <string name="det_title">حساب الزبون</string>
+    <string name="det_current_debt">رصيد الدين الحالي</string>
+    <string name="det_call">اتصال</string>
+    <string name="det_whatsapp">واتساب</string>
+    <string name="det_remind">تذكير دين</string>
+    <string name="det_pay">تسجيل دفعة سداد دين</string>
+    <string name="det_tab_purchases">المشتريات (%1$d)</string>
+    <string name="det_tab_payments">الدفعات (%1$d)</string>
+    <string name="det_pay_title">تسجيل دفعة سداد</string>
+    <string name="det_pay_amount">المبلغ (₪)</string>
+    <string name="det_pay_save">حفظ</string>
+    <string name="det_pay_invalid">أدخل مبلغاً صحيحاً</string>
+    <string name="det_no_debt">لا يوجد دين على هذا الزبون</string>
+    <string name="det_paid">تم تسجيل الدفعة</string>
+    <string name="det_payment_label">سداد (%1$s)</string>
+    <string name="det_no_purchases">لا توجد مشتريات بعد</string>
+    <string name="det_no_payments">لا توجد دفعات بعد</string>
+    <string name="det_remind_set">تم ضبط التذكير: %1$s</string>
+    <string name="det_wa_message">مرحباً %1$s، نذكّرك بأن رصيد الدين المستحق عليك هو ₪ %2$s. شكراً لك.</string>
+    <string name="det_no_phone">لا يوجد رقم هاتف</string>
+    <string name="det_no_app">لا يوجد تطبيق مناسب</string>
+
+    <!-- التقارير -->
+    <string name="rep_title">التقارير والأرباح</string>
+    <string name="rep_today">اليوم</string>
+    <string name="rep_week">الأسبوع</string>
+    <string name="rep_month">الشهر</string>
+    <string name="rep_sales">إجمالي المبيعات</string>
+    <string name="rep_profit">صافي الربح</string>
+    <string name="rep_methods">توزيع طريقة الدفع</string>
+    <string name="rep_top">أعلى المنتجات مبيعاً</string>
+    <string name="rep_empty">لا توجد مبيعات في هذه الفترة</string>
+
+    <!-- الإعدادات -->
+    <string name="set_title">الإعدادات والنسخ الاحتياطي</string>
+    <string name="set_store_card">بيانات المتجر للفواتير</string>
+    <string name="set_store_phone_default">0599-123456</string>
+    <string name="set_store_address_default">غزة — الرمال، شارع عمر المختار</string>
+    <string name="set_low_stock">إشعارات نواقص المخزون</string>
+    <string name="set_backup_title">النسخ الاحتياطي والاستعادة</string>
+    <string name="set_bonus">Bonus A</string>
+    <string name="set_last_backup">آخر نسخة: %1$s</string>
+    <string name="set_never">لا توجد نسخة بعد</string>
+    <string name="set_export">تصدير نسخة</string>
+    <string name="set_restore">استعادة نسخة</string>
+    <string name="set_change_pin">تغيير رمز الدخول (PIN)</string>
+    <string name="set_about">حول التطبيق وأسماء الفريق</string>
+    <string name="set_about_message">Gaza POS\nنقطة بيع ودفتر ديون يعمل أوفلاين\n\nتطوير: علي أبو حطب وأحمد\nالإصدار 1.0</string>
+    <string name="set_export_ok">تم تصدير النسخة الاحتياطية</string>
+    <string name="set_export_fail">فشل التصدير</string>
+    <string name="set_restore_title">استعادة نسخة</string>
+    <string name="set_restore_msg">سيتم استبدال كل بيانات التطبيق الحالية بالنسخة المختارة. هل تريد المتابعة؟</string>
+    <string name="set_restore_invalid">الملف ليس نسخة احتياطية صالحة</string>
+    <string name="set_restore_fail">فشلت الاستعادة</string>
+    <string name="set_restore_ok">تمت الاستعادة بنجاح</string>
+    <string name="set_ok">حسناً</string>
+
+    <!-- القائمة الجانبية -->
+    <string name="drawer_status">وضع العمل المحلي (أوفلاين 100%)</string>
+    <string name="drawer_section_main">القائمة الرئيسية</string>
+    <string name="drawer_categories">التصنيفات</string>
+    <string name="drawer_invoices">الفواتير</string>
+    <string name="drawer_reports">التقارير والأرباح</string>
+    <string name="drawer_settings">الإعدادات والنسخ الاحتياطي</string>
+    <string name="drawer_section_security">الأمان</string>
+    <string name="drawer_lock">قفل التطبيق (PIN)</string>
+    <string name="drawer_version">الإصدار v1.0</string>
+    <string name="drawer_chip">LiveData + Room</string>
+    <string name="drawer_close">إغلاق</string>
+</resources>

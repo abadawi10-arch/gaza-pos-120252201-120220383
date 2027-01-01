@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="field_bg">#F1F5F9</color>
+    <color name="backup_bg">#F0FDFA</color>
+    <color name="report_label">#CCFFFFFF</color>
+    <color name="method_bank">#2563EB</color>
+    <color name="method_debt">#D97706</color>
+    <color name="method_cash">#059669</color>
+    <color name="method_wallet">#7C3AED</color>
+    <color name="switch_off">#CBD5E1</color>
+</resources>

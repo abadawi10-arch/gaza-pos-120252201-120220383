@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/splash_white"
+    android:orientation="vertical">
+
+    <!-- الخط الفاصل العلوي -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/dash_border" />
+
+    <!-- عناصر القائمة السفلية -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:orientation="horizontal"
+        android:baselineAligned="false">
+
+        <!-- الرئيسية -->
+        <LinearLayout
+            android:id="@+id/navHome"
+            style="@style/DashNavItem">
+
+            <FrameLayout
+                android:layout_width="56dp"
+                android:layout_height="32dp">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_dash_home"
+                    app:tint="@color/splash_primary"
+                    android:contentDescription="@null" />
+
+            </FrameLayout>
+
+            <TextView
+                style="@style/DashNavLabel"
+                android:text="@string/nav_home" />
+
+        </LinearLayout>
+
+        <!-- البيع -->
+        <LinearLayout
+            android:id="@+id/navSale"
+            style="@style/DashNavItem">
+
+            <FrameLayout
+                android:layout_width="56dp"
+                android:layout_height="32dp">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_dash_basket"
+                    app:tint="@color/splash_primary"
+                    android:contentDescription="@null" />
+
+            </FrameLayout>
+
+            <TextView
+                style="@style/DashNavLabel"
+                android:text="@string/nav_sale" />
+
+        </LinearLayout>
+
+        <!-- المنتجات -->
+        <LinearLayout
+            android:id="@+id/navProducts"
+            style="@style/DashNavItem">
+
+            <FrameLayout
+                android:layout_width="56dp"
+                android:layout_height="32dp">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_dash_box"
+                    app:tint="@color/splash_primary"
+                    android:contentDescription="@null" />
+
+            </FrameLayout>
+
+            <TextView
+                style="@style/DashNavLabel"
+                android:text="@string/nav_products" />
+
+        </LinearLayout>
+
+        <!-- الزبائن -->
+        <LinearLayout
+            android:id="@+id/navCustomers"
+            style="@style/DashNavItem">
+
+            <FrameLayout
+                android:layout_width="56dp"
+                android:layout_height="32dp">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_dash_user"
+                    app:tint="@color/splash_primary"
+                    android:contentDescription="@null" />
+
+            </FrameLayout>
+
+            <TextView
+                style="@style/DashNavLabel"
+                android:text="@string/nav_customers" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

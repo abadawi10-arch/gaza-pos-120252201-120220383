@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash"
+    android:gravity="center_horizontal"
+    android:layoutDirection="rtl"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="28dp"
+        android:layout_marginTop="36dp"
+        android:background="@drawable/bg_splash_badge"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingHorizontal="20dp">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginEnd="8dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_splash_shield" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/cairo_bold"
+            android:includeFontPadding="false"
+            android:text="@string/splash_offline"
+            android:textColor="@color/splash_mint"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="128" />
+
+    <ImageView
+        android:layout_width="116dp"
+        android:layout_height="116dp"
+        android:background="@drawable/bg_splash_logo"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_splash_logo" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:fontFamily="@font/cairo_bold"
+        android:includeFontPadding="false"
+        android:text="@string/splash_title"
+        android:textColor="@color/splash_white"
+        android:textSize="40sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:fontFamily="@font/cairo_bold"
+        android:includeFontPadding="false"
+        android:text="@string/splash_subtitle"
+        android:textColor="@color/splash_mint"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:fontFamily="@font/cairo_regular"
+        android:includeFontPadding="false"
+        android:text="@string/splash_english"
+        android:textColor="@color/splash_mint_dark"
+        android:textSize="11sp" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="156" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="28dp"
+        android:layout_marginBottom="32dp"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_splash_primary"
+            android:fontFamily="@font/cairo_bold"
+            android:stateListAnimator="@null"
+            android:text="@string/splash_login"
+            android:textAllCaps="false"
+            android:textColor="@color/splash_primary"
+            android:textSize="14sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnCreatePin"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_splash_secondary"
+            android:fontFamily="@font/cairo_bold"
+            android:stateListAnimator="@null"
+            android:text="@string/splash_create"
+            android:textAllCaps="false"
+            android:textColor="@color/splash_mint"
+            android:textSize="14sp" />
+    </LinearLayout>
+</LinearLayout>

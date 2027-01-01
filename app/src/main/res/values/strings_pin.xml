@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pin_back">البداية</string>
+    <string name="pin_setup">Setup / Sign Up</string>
+    <string name="pin_title">إنشاء رمز دخول جديد</string>
+    <string name="pin_confirm">أعد إدخال الرمز للتأكيد</string>
+    <string name="pin_hint">ادخل 4 أرقام ثم قم بتأكيدها لحماية بيانات المتجر</string>
+    <string name="pin_new">جديد</string>
+    <string name="pin_mismatch">الرمز غير متطابق، حاول من جديد</string>
+    <string name="pin_saved">تم حفظ الرمز</string>
+    <string name="pin_login_badge">Login / Lock</string>
+    <string name="pin_enter_title">أدخل رمز الدخول (PIN)</string>
+    <string name="pin_attempts">المحاولات: %1$d/5 • يقفل 30 ثانية بعد 5 أخطاء</string>
+    <string name="pin_locked">مقفول، حاول بعد %1$d ثانية</string>
+    <string name="pin_wrong">الرمز غير صحيح</string>
+    <string name="pin_attempts_default">المحاولات: 0/5 • يقفل 30 ثانية بعد 5 أخطاء</string>
+
+</resources>

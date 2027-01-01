@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cust_title">الزبائن ودفتر الديون</string>
+    <string name="cust_all">كل الزبائن (%1$d)</string>
+    <string name="cust_debtors">المدينون فقط (%1$d)</string>
+    <string name="cust_reminder">%1$s • تذكير %2$s</string>
+    <string name="cust_add">إضافة زبون</string>
+</resources>
